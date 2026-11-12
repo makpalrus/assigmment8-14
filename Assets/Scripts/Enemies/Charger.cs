@@ -38,20 +38,21 @@ public class Charger : EnemyBrain
         {
             case State.Idle:
                 Face(TargetPosition.x);
-                if (BothVisible() && CanSeePlayer() && Mathf.Abs(TargetPosition.y - Position.y) <= stats.laneTolerance)
-                {
-                    destination = Mathf.Clamp(Position.x + facing * stats.dashDistance, left, right);
-                    if (Mathf.Abs(destination - Position.x) < stats.hitReach) break;
-                    hit = false;
-                    SetState(State.WindUp);
-                }
+                if (!BothVisible()) break;
+                if (!CanSeePlayer()) break;
+                float heightDifference = Mathf.Abs(TargetPosition.y - Position.y);
+                if (heightDifference > stats.laneTolerance) break;
+                destination = GetDashDestination();
+                if (Mathf.Abs(destination - Position.x) < stats.hitReach) break;
+                hit = false;
+                SetState(State.WindUp);
                 break;
             case State.WindUp:
                 Face(TargetPosition.x);
                 if (timer < stats.windUp) break;
                 if (BothVisible())
                 {
-                    destination = Mathf.Clamp(Position.x + facing * stats.dashDistance, left, right);
+                    destination = GetDashDestination();
                     SetState(State.Dash);
                 }
                 else SetState(State.Stunned);
@@ -63,17 +64,28 @@ public class Charger : EnemyBrain
                     break;
                 }
                 bool reached = StepToward(destination, stats.dashSpeed);
-                if (!hit && Vector2.Distance(Position, TargetPosition) <= stats.hitReach && ClearLine(TargetPosition))
-                {
-                    hit = true;
-                    target.TakeDamage(stats.damage);
-                }
+                TryHitPlayer();
                 if (reached) SetState(State.Stunned);
                 break;
             case State.Stunned:
                 if (timer >= stats.cooldown) SetState(State.Idle);
                 break;
         }
+    }
+
+    float GetDashDestination()
+    {
+        float endX = Position.x + facing * stats.dashDistance;
+        return Mathf.Clamp(endX, left, right);
+    }
+
+    void TryHitPlayer()
+    {
+        if (hit) return;
+        if (Vector2.Distance(Position, TargetPosition) > stats.hitReach) return;
+        if (!ClearLine(TargetPosition)) return;
+        hit = true;
+        target.TakeDamage(stats.damage);
     }
 
 }

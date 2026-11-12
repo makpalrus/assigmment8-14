@@ -74,8 +74,12 @@ public class Patroller : EnemyBrain
         }
     }
 
-    bool InReach() => Vector2.Distance(Position, TargetPosition) <= stats.strikeReach
-        && (TargetPosition.x - Position.x) * facing >= 0;
+    bool InReach()
+    {
+        if (Vector2.Distance(Position, TargetPosition) > stats.strikeReach) return false;
+        float playerDirection = (TargetPosition.x - Position.x) * facing;
+        return playerDirection >= 0;
+    }
 
     void Patrol()
     {

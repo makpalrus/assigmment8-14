@@ -5,7 +5,6 @@ public class Shooter : EnemyBrain
     enum State { Idle, KeepDistance, Aim, Cooldown }
     State state;
     Vector2 shotDirection;
-    Vector2 home;
     [SerializeField] LineRenderer laser;
     [SerializeField] EnemyProjectile projectilePrefab;
     float left, right;
@@ -15,7 +14,7 @@ public class Shooter : EnemyBrain
     {
         base.Start();
         if (!picture) return;
-        home = Position;
+        Vector2 home = Position;
         left = home.x + stats.waypointOffsets.x;
         right = home.x + stats.waypointOffsets.y;
         Face(home.x - 1f);
@@ -42,7 +41,7 @@ public class Shooter : EnemyBrain
         switch (state)
         {
             case State.Idle:
-                if (CanSeePlayer() && BothVisible()) SetState(State.KeepDistance);
+                if (CanSeePlayer()) SetState(State.KeepDistance);
                 else if (timer >= stats.scanInterval)
                 {
                     Face(Position.x - facing);
@@ -50,7 +49,7 @@ public class Shooter : EnemyBrain
                 }
                 break;
             case State.KeepDistance:
-                if (!CanSeePlayer() || !BothVisible())
+                if (!CanSeePlayer())
                 {
                     lostTime += Time.fixedDeltaTime;
                     if (lostTime >= stats.loseTime) SetState(State.Idle);

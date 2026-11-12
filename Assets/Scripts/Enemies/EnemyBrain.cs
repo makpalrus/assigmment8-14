@@ -15,21 +15,22 @@ public abstract class EnemyBrain : MonoBehaviour
     [SerializeField] protected SpriteRenderer picture;
     protected int facing = 1;
     protected float timer;
-    float senseTimer;
-    bool seesPlayer;
+    protected GameUI ui;
     protected Vector2 Position => transform.position;
     protected Vector2 TargetPosition => targetBody.bounds.center;
 
-    public void SetTarget(Player player, Camera camera)
+    public void SetTarget(GameUI gameUI)
     {
+        ui = gameUI;
+        Player player = ui.player;
         target = player.GetComponent<PlayerHealth>();
         targetBody = player.GetComponent<Collider2D>();
-        view = camera;
+        view = ui.view;
     }
 
     protected virtual void Start()
     {
-        if (!stats || !target || !targetBody || !view || !picture)
+        if (!ReferencesAssigned())
         {
             Debug.LogError("Assign enemy stats, renderer and level references in the Inspector.", this);
             enabled = false;
@@ -39,26 +40,27 @@ public abstract class EnemyBrain : MonoBehaviour
         if (stateLabel) stateLabel.gameObject.SetActive(Application.isEditor || Debug.isDebugBuild);
     }
 
+    bool ReferencesAssigned()
+    {
+        if (!ui) return false;
+        if (!stats) return false;
+        if (!target) return false;
+        if (!targetBody) return false;
+        if (!view) return false;
+        if (!picture) return false;
+        return true;
+    }
+
     void FixedUpdate()
     {
-        if (target && targetBody && view && GameUI.Instance && GameUI.Instance.IsPlaying)
-        {
-            timer += Time.fixedDeltaTime;
-            senseTimer -= Time.fixedDeltaTime;
-            if (senseTimer <= 0f)
-            {
-                senseTimer = stats.senseInterval;
-                seesPlayer = CheckSight();
-            }
-            Tick();
-        }
+        if (!ui.IsPlaying) return;
+        timer += Time.fixedDeltaTime;
+        Tick();
     }
 
     protected abstract void Tick();
 
-    protected bool CanSeePlayer() => seesPlayer;
-
-    bool CheckSight()
+    protected bool CanSeePlayer()
     {
         Vector2 toPlayer = TargetPosition - Position;
 
@@ -79,29 +81,40 @@ public abstract class EnemyBrain : MonoBehaviour
         return hit.collider == null;
     }
 
-    protected bool BothVisible() => Visible(view, Position) && Visible(view, TargetPosition);
+    protected bool BothVisible()
+    {
+        if (!Visible(view, Position)) return false;
+        return Visible(view, TargetPosition);
+    }
 
     public static bool Visible(Camera camera, Vector2 point)
     {
-        Vector3 p = camera.WorldToViewportPoint(point);
-        return p.z > 0 && p.x > 0 && p.x < 1 && p.y > 0 && p.y < 1;
+        Vector3 screenPoint = camera.WorldToViewportPoint(point);
+        if (screenPoint.z <= 0) return false;
+        if (screenPoint.x <= 0 || screenPoint.x >= 1) return false;
+        if (screenPoint.y <= 0 || screenPoint.y >= 1) return false;
+        return true;
     }
 
-    protected void Face(float x)
+    protected void Face(float targetX)
     {
-        if (!Mathf.Approximately(x, Position.x))
-            facing = x > Position.x ? 1 : -1;
+        if (!Mathf.Approximately(targetX, Position.x))
+        {
+            if (targetX > Position.x) facing = 1;
+            else facing = -1;
+        }
         picture.flipX = facing < 0;
     }
 
-    protected bool StepToward(float x, float speed)
+    protected bool StepToward(float targetX, float speed)
     {
-        Face(x);
-        Vector2 next = new Vector2(Mathf.MoveTowards(Position.x, x, speed * Time.fixedDeltaTime), Position.y);
-        if (!ClearLine(next))
+        Face(targetX);
+        float nextX = Mathf.MoveTowards(Position.x, targetX, speed * Time.fixedDeltaTime);
+        Vector2 nextPosition = new Vector2(nextX, Position.y);
+        if (!ClearLine(nextPosition))
             return true;
-        transform.position = next;
-        return Mathf.Approximately(next.x, x);
+        transform.position = nextPosition;
+        return Mathf.Approximately(nextX, targetX);
     }
 
     protected void Warn()
@@ -121,7 +134,7 @@ public abstract class EnemyBrain : MonoBehaviour
         {
             stateLabel.transform.rotation = view.transform.rotation;
         }
-        if (targetBody) Debug.DrawRay(Position, TargetPosition - Position, seesPlayer ? Color.green : Color.red);
+        if (targetBody) Debug.DrawRay(Position, TargetPosition - Position, CanSeePlayer() ? Color.green : Color.red);
     }
 
     void OnDrawGizmosSelected()
