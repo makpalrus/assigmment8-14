@@ -20,3 +20,8 @@ MonoBehaviour:
   invincibilityTime: 1
   blinkInterval: 0.1
   hazardDamage: 1
+  attackDamage: 1
+  attackCooldown: 0.4
+  projectileSpeed: 8
+  projectileLifetime: 2
+  projectileScale: 0.28

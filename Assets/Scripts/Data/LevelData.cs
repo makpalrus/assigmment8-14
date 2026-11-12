@@ -15,7 +15,6 @@ public class LevelData : ScriptableObject
 {
     public int number;
     public string title;
-    public GameObject layoutPrefab;
     public Vector3 playerSpawn;
     public PlayerStats playerStats;
     public ItemStats itemStats;
@@ -25,4 +24,5 @@ public class LevelData : ScriptableObject
     public int goalAmount;
     public float timeLimit;
     public int nextLevel;
+    public bool requireBoss;
 }

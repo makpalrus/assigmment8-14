@@ -14,17 +14,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   number: 3
   title: Level3
-  layoutPrefab: {fileID: 3497700129463855063, guid: 50f5e07a1e70ed340a86a4101551a1af, type: 3}
-  playerSpawn: {x: -0.03, y: -3.3, z: 0}
+  playerSpawn: {x: -4.6, y: -3.3, z: 0}
   playerStats: {fileID: 11400000, guid: 3a4438bfbfd61ff42943cf84651f7557, type: 2}
   itemStats: {fileID: 11400000, guid: ba36b1e3a88e9a74ca3517b36148e449, type: 2}
   goal: 0
   spawnPoints:
-  - {x: 3.55, y: 2.35}
+  - {x: 2.5, y: -2.8}
   waves:
-  - enemyPrefab: {fileID: 2497014769755866404, guid: 26bd566e1df3eea48928cd57670fbb86, type: 3}
+  - enemyPrefab: {fileID: 6406920382025589931, guid: 92298de75d48131488b5bd4ed13fbaa0, type: 3}
     count: 1
     delay: 0
   goalAmount: 10
   timeLimit: 0
   nextLevel: 0
+  requireBoss: 1

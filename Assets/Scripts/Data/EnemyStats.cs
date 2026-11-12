@@ -3,6 +3,7 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "EnemyStats", menuName = "Game/Enemy Stats")]
 public class EnemyStats : ScriptableObject
 {
+    public int maxHP = 8;
     public float visionRange;
     public float visionAngle;
     public float windUp;
@@ -21,7 +22,6 @@ public class EnemyStats : ScriptableObject
     public float laneTolerance;
     public float hitReach;
     public float loseTime = 2f;
-    public float senseInterval = .2f;
     public float preferredDistance = 5f;
     public float moveSpeed = 2.2f;
     public float recoveryTime = .4f;

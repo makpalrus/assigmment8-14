@@ -11,4 +11,9 @@ public class PlayerStats : ScriptableObject
     public float invincibilityTime;
     public float blinkInterval;
     public int hazardDamage;
+    public int attackDamage = 1;
+    public float attackCooldown = .4f;
+    public float projectileSpeed = 8f;
+    public float projectileLifetime = 2f;
+    public float projectileScale = .28f;
 }

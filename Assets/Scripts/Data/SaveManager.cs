@@ -3,31 +3,23 @@ using UnityEngine;
 [DefaultExecutionOrder(-4000)]
 public class SaveManager : MonoBehaviour
 {
-    static SaveManager instance;
+    public static SaveManager Instance;
     public SaveData Data { get; private set; }
-
-    public static SaveManager Instance
-    {
-        get
-        {
-            return instance;
-        }
-    }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     static void ResetStatics()
     {
-        instance = null;
+        Instance = null;
     }
 
     void Awake()
     {
-        if (instance && instance != this)
+        if (Instance && Instance != this)
         {
             Destroy(gameObject);
             return;
         }
-        instance = this;
+        Instance = this;
         DontDestroyOnLoad(gameObject);
         Data = SaveSystem.Load();
     }
@@ -55,11 +47,10 @@ public class SaveManager : MonoBehaviour
 
     public bool ResetProgress()
     {
-        SaveData defaults = new SaveData();
         if (!SaveSystem.Delete())
             return false;
 
-        Data = defaults;
+        Data = new SaveData();
         if (GameAudio.Instance) GameAudio.Instance.ApplyVolume();
         return true;
     }

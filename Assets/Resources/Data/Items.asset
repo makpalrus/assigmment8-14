@@ -13,11 +13,5 @@ MonoBehaviour:
   m_Name: Items
   m_EditorClassIdentifier: Assembly-CSharp::ItemStats
   heartHealing: 1
-  coinBobHeight: 0.08
-  coinBobFrequency: 3
   platformTravel: 0.65
   platformSpeed: 1.4
-  birdTravel: 1.2
-  birdSpeed: 1.6
-  birdBobHeight: 0.16
-  birdBobFrequency: 4
