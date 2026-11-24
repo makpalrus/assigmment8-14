@@ -1,0 +1,212 @@
+[
+  {
+    "file": "jump.ogg",
+    "sourceFile": "Audio/phaseJump1.ogg",
+    "author": "Kenney",
+    "pack": "Digital Audio",
+    "sourceUrl": "https://kenney.nl/assets/digital-audio",
+    "license": "CC0-1.0",
+    "sha256": "C60069ED7108678DD6A1306404D168A93CC2575CDA37B06ADD9DD6C4D46352A3",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "land.ogg",
+    "sourceFile": "Audio/drop_001.ogg",
+    "author": "Kenney",
+    "pack": "Interface Sounds",
+    "sourceUrl": "https://kenney.nl/assets/interface-sounds",
+    "license": "CC0-1.0",
+    "sha256": "692EE3A6F1821402CA649FF735BEE9591DC4846C8098FC7D6A90FD15FA57C1AF",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "coin.ogg",
+    "sourceFile": "Audio/highUp.ogg",
+    "author": "Kenney",
+    "pack": "Digital Audio",
+    "sourceUrl": "https://kenney.nl/assets/digital-audio",
+    "license": "CC0-1.0",
+    "sha256": "CBC1C3C7CCF5D7903818144A4C3F5B2ED2385095792F29D8D7C76360BA4FA559",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "heal.ogg",
+    "sourceFile": "Audio/powerUp3.ogg",
+    "author": "Kenney",
+    "pack": "Digital Audio",
+    "sourceUrl": "https://kenney.nl/assets/digital-audio",
+    "license": "CC0-1.0",
+    "sha256": "59E7591F7A068882767BC1FD61EDABF479B78787466D3A70BC49DFA0533777D2",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "hurt.ogg",
+    "sourceFile": "Audio/zap1.ogg",
+    "author": "Kenney",
+    "pack": "Digital Audio",
+    "sourceUrl": "https://kenney.nl/assets/digital-audio",
+    "license": "CC0-1.0",
+    "sha256": "4E4BF11C671A4BE0723022A7177F8E122329FA32A0C59555581F4193ED111585",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "hurt_2.ogg",
+    "sourceFile": "Audio/zap2.ogg",
+    "author": "Kenney",
+    "pack": "Digital Audio",
+    "sourceUrl": "https://kenney.nl/assets/digital-audio",
+    "license": "CC0-1.0",
+    "sha256": "169CF3876647BAE0A28A7EB3FC5B5BD573AB9EFAE7B56B64A8700FF9BAFB3494",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "hurt_3.ogg",
+    "sourceFile": "Audio/spaceTrash1.ogg",
+    "author": "Kenney",
+    "pack": "Digital Audio",
+    "sourceUrl": "https://kenney.nl/assets/digital-audio",
+    "license": "CC0-1.0",
+    "sha256": "8F702781627C95CF9F91724DAB3BCDB46BB87CC0CCF2A350748798DBA6BC82AA",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "death.ogg",
+    "sourceFile": "Audio/phaserDown1.ogg",
+    "author": "Kenney",
+    "pack": "Digital Audio",
+    "sourceUrl": "https://kenney.nl/assets/digital-audio",
+    "license": "CC0-1.0",
+    "sha256": "D2D046CD0247045F8819905FC9719A7237CCBD590B3128CE58A61A81F50D208B",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "click.ogg",
+    "sourceFile": "Audio/click_001.ogg",
+    "author": "Kenney",
+    "pack": "Interface Sounds",
+    "sourceUrl": "https://kenney.nl/assets/interface-sounds",
+    "license": "CC0-1.0",
+    "sha256": "CCFB7FA0CCCDD9FAEC0EB16033C732B1E308D139D80F799161495D58F7ADCDB9",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "unlock.ogg",
+    "sourceFile": "Audio/threeTone1.ogg",
+    "author": "Kenney",
+    "pack": "Digital Audio",
+    "sourceUrl": "https://kenney.nl/assets/digital-audio",
+    "license": "CC0-1.0",
+    "sha256": "BDF21EB12E65507F091D074886FDAC820E1CCAE51D060CAA168E5567ACADB84B",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "lose.ogg",
+    "sourceFile": "Audio/error_004.ogg",
+    "author": "Kenney",
+    "pack": "Interface Sounds",
+    "sourceUrl": "https://kenney.nl/assets/interface-sounds",
+    "license": "CC0-1.0",
+    "sha256": "0B574CEA597D96507E782AE9764F88482CE49F46E931E57054BF7150047F2D69",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "patrolwarning.ogg",
+    "sourceFile": "Audio/tone1.ogg",
+    "author": "Kenney",
+    "pack": "Digital Audio",
+    "sourceUrl": "https://kenney.nl/assets/digital-audio",
+    "license": "CC0-1.0",
+    "sha256": "12C6A1955AAD54CB04206B5E9985DF4379EBC598A01B65070609E0B0A3B9B026",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "shooterwarning.ogg",
+    "sourceFile": "Audio/twoTone1.ogg",
+    "author": "Kenney",
+    "pack": "Digital Audio",
+    "sourceUrl": "https://kenney.nl/assets/digital-audio",
+    "license": "CC0-1.0",
+    "sha256": "8732F14D6398407A8F1DF77B986C2099CFD88F6583E1272CB60497CB2FE8DA1D",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "chargerwarning.ogg",
+    "sourceFile": "Audio/lowThreeTone.ogg",
+    "author": "Kenney",
+    "pack": "Digital Audio",
+    "sourceUrl": "https://kenney.nl/assets/digital-audio",
+    "license": "CC0-1.0",
+    "sha256": "B4B3BC7420E71BFBEC49A6EA13B8C12D76A5751CBDF063D8A8AC017C0B1E1D87",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "strike.ogg",
+    "sourceFile": "Audio/pepSound2.ogg",
+    "author": "Kenney",
+    "pack": "Digital Audio",
+    "sourceUrl": "https://kenney.nl/assets/digital-audio",
+    "license": "CC0-1.0",
+    "sha256": "5A33494E622C15C4587E0A19447CF55C86283FAAC0E6C1238B550F43A30F16A3",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "shoot.ogg",
+    "sourceFile": "Audio/laser1.ogg",
+    "author": "Kenney",
+    "pack": "Digital Audio",
+    "sourceUrl": "https://kenney.nl/assets/digital-audio",
+    "license": "CC0-1.0",
+    "sha256": "0BF468769B48A834DC1C6E38E457F2C71159B010225A9AEDF84316795E8CC3E5",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "dash.ogg",
+    "sourceFile": "Audio/phaserUp1.ogg",
+    "author": "Kenney",
+    "pack": "Digital Audio",
+    "sourceUrl": "https://kenney.nl/assets/digital-audio",
+    "license": "CC0-1.0",
+    "sha256": "4423D459FC15FDD8593A4584D71E272EC2E5F8BDC11B759DB623FC613FFD957C",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "menu.wav",
+    "sourceFile": "platformer.wav",
+    "author": "Louswan",
+    "pack": "Overworld Theme",
+    "sourceUrl": "https://opengameart.org/content/overworld-theme-0",
+    "license": "CC0-1.0",
+    "sha256": "774B8B24A9D553E79CCF50A95EA550EFCB4106693F72AC6215B038EACC8D00B4",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "level.wav",
+    "sourceFile": "platformer_alt_0.wav",
+    "author": "Louswan",
+    "pack": "Overworld Theme",
+    "sourceUrl": "https://opengameart.org/content/overworld-theme-0",
+    "license": "CC0-1.0",
+    "sha256": "E8514DFD29C6D2FB9AD23CDCB315955EF5460735671B6B22D282916E62F6ECF3",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "levelComplete.ogg",
+    "sourceFile": "Audio/8-Bit jingles/jingles_NES08.ogg",
+    "author": "Kenney",
+    "pack": "Music Jingles",
+    "sourceUrl": "https://kenney.nl/assets/music-jingles",
+    "license": "CC0-1.0",
+    "sha256": "ED99F241626D54754C8E73AF1B2E9146E04A4A4A6BA353671DD9F1501C6C8109",
+    "changes": "Renamed only; original audio bytes retained"
+  },
+  {
+    "file": "win.ogg",
+    "sourceFile": "Audio/Steel jingles/jingles_STEEL03.ogg",
+    "author": "Kenney",
+    "pack": "Music Jingles",
+    "sourceUrl": "https://kenney.nl/assets/music-jingles",
+    "license": "CC0-1.0",
+    "sha256": "21233E95B5E2C167293484C9906264C632A5F1FE45744D1D5B52BA1DFB0A18FB",
+    "changes": "Renamed only; original audio bytes retained"
+  }
+]

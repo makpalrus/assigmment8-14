@@ -11,19 +11,23 @@ public class VolumeSlider : MonoBehaviour
     void OnEnable()
     {
         SaveData data = SaveManager.Instance.Data;
-        float value = param == "MasterVol" ? data.masterVolume : param == "MusicVol" ? data.musicVolume : data.soundVolume;
+        float value = data.soundVolume;
+        if (param == "MasterVol") value = data.masterVolume;
+        else if (param == "MusicVol") value = data.musicVolume;
         slider.SetValueWithoutNotify(value);
     }
 
     public void Set(float value)
     {
-        mixer.SetFloat(param, Mathf.Log10(Mathf.Max(value, .0001f)) * 20f);
-        if (param == "MasterVol") SaveManager.Instance.Data.masterVolume = value;
-        else if (param == "MusicVol") SaveManager.Instance.Data.musicVolume = value;
+        float decibels = Mathf.Log10(Mathf.Max(value, .0001f)) * 20f;
+        mixer.SetFloat(param, decibels);
+        SaveData data = SaveManager.Instance.Data;
+        if (param == "MasterVol") data.masterVolume = value;
+        else if (param == "MusicVol") data.musicVolume = value;
         else
         {
-            SaveManager.Instance.Data.soundVolume = value;
-            mixer.SetFloat("UIVol", Mathf.Log10(Mathf.Max(value, .0001f)) * 20f);
+            data.soundVolume = value;
+            mixer.SetFloat("UIVol", decibels);
         }
         SaveManager.Instance.Save();
     }

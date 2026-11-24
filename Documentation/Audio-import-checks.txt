@@ -1,0 +1,65 @@
+Licensed audio import and reference checks
+PASS All 20 audio files replaced
+PASS chargerwarning.ogg imports as a non-empty AudioClip
+  duration=1,019s, rate=44100, channels=1
+PASS click.ogg imports as a non-empty AudioClip
+  duration=0,100s, rate=44100, channels=1
+PASS coin.ogg imports as a non-empty AudioClip
+  duration=1,202s, rate=44100, channels=1
+PASS dash.ogg imports as a non-empty AudioClip
+  duration=0,496s, rate=44100, channels=1
+PASS death.ogg imports as a non-empty AudioClip
+  duration=0,470s, rate=44100, channels=1
+PASS heal.ogg imports as a non-empty AudioClip
+  duration=1,149s, rate=44100, channels=1
+PASS hurt.ogg imports as a non-empty AudioClip
+  duration=1,019s, rate=44100, channels=1
+PASS hurt_2.ogg imports as a non-empty AudioClip
+  duration=1,228s, rate=44100, channels=1
+PASS hurt_3.ogg imports as a non-empty AudioClip
+  duration=1,453s, rate=44100, channels=1
+PASS jump.ogg imports as a non-empty AudioClip
+  duration=0,470s, rate=44100, channels=1
+PASS land.ogg imports as a non-empty AudioClip
+  duration=0,110s, rate=44100, channels=1
+PASS lose.ogg imports as a non-empty AudioClip
+  duration=0,103s, rate=44100, channels=1
+PASS patrolwarning.ogg imports as a non-empty AudioClip
+  duration=0,662s, rate=44100, channels=1
+PASS shoot.ogg imports as a non-empty AudioClip
+  duration=1,101s, rate=44100, channels=1
+PASS shooterwarning.ogg imports as a non-empty AudioClip
+  duration=0,724s, rate=44100, channels=1
+PASS strike.ogg imports as a non-empty AudioClip
+  duration=0,549s, rate=44100, channels=1
+PASS unlock.ogg imports as a non-empty AudioClip
+  duration=0,827s, rate=44100, channels=1
+PASS win.ogg imports as a non-empty AudioClip
+  duration=1,759s, rate=44100, channels=1
+PASS level.wav imports as a non-empty AudioClip
+  duration=41,378s, rate=44100, channels=2
+PASS menu.wav imports as a non-empty AudioClip
+  duration=33,100s, rate=44100, channels=2
+PASS GameAudio.jump keeps its assigned licensed clip
+PASS GameAudio.land keeps its assigned licensed clip
+PASS GameAudio.coin keeps its assigned licensed clip
+PASS GameAudio.heal keeps its assigned licensed clip
+PASS GameAudio.death keeps its assigned licensed clip
+PASS GameAudio.click keeps its assigned licensed clip
+PASS GameAudio.unlock keeps its assigned licensed clip
+PASS GameAudio.finish keeps its assigned licensed clip
+PASS GameAudio.lose keeps its assigned licensed clip
+PASS GameAudio.patrolWarning keeps its assigned licensed clip
+PASS GameAudio.shooterWarning keeps its assigned licensed clip
+PASS GameAudio.chargerWarning keeps its assigned licensed clip
+PASS GameAudio.strike keeps its assigned licensed clip
+PASS GameAudio.shoot keeps its assigned licensed clip
+PASS GameAudio.dash keeps its assigned licensed clip
+PASS Three hit variants remain assigned
+PASS All AudioSources keep their mixer groups
+PASS Two different music clips remain assigned
+PASS Both music tracks exceed 30 seconds
+PASS Music sources remain looped
+PASS Original pack licenses and CC0 legal text are included
+Later adjustment: coin.ogg replaced with Kenney Audio/highUp.ogg (CC0), 0.549 seconds; file signature/source hash/GUID checked. Full Unity import checks above refer to the earlier selection.
+Later adjustment: final victory now uses jingles_STEEL03.ogg; a separate levelComplete.ogg uses jingles_NES08.ogg. Both are original CC0 Kenney files, and file-level signatures, durations, hashes and prefab references were verified. Earlier Unity import results above predate this adjustment.

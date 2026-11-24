@@ -7,27 +7,27 @@ public class MusicManager : MonoBehaviour
     public static MusicManager Instance;
     public AudioSource a, b;
     public float volume = .28f, fadeTime = 1f;
-    public AudioSource Current { get; private set; }
+    AudioSource current;
 
     void Awake()
     {
         if (Instance && Instance != this) { Destroy(gameObject); return; }
         Instance = this;
-        Current = a;
+        current = a;
         DontDestroyOnLoad(gameObject);
     }
 
     public void Play(AudioClip clip)
     {
-        if (!clip || Current.clip == clip && Current.isPlaying) return;
+        if (!clip || current.clip == clip && current.isPlaying) return;
         StopAllCoroutines();
-        AudioSource next = Current == a ? b : a;
+        AudioSource next = current == a ? b : a;
         next.Stop();
         next.clip = clip;
         next.volume = 0f;
         next.Play();
-        StartCoroutine(Crossfade(Current, next));
-        Current = next;
+        StartCoroutine(Crossfade(current, next));
+        current = next;
     }
 
     IEnumerator Crossfade(AudioSource from, AudioSource to)

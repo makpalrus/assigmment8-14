@@ -9,7 +9,7 @@ public class GameAudio : MonoBehaviour
     public PauseAudio pauseAudio;
     public AudioSource effects, interfaceSource;
     public SfxPlayer hits;
-    public AudioClip jump, land, coin, heal, death, click, unlock, finish, lose;
+    public AudioClip jump, land, coin, heal, death, click, unlock, levelComplete, finish, lose;
     public AudioClip patrolWarning, shooterWarning, chargerWarning, strike, shoot, dash;
 
     void Awake()
@@ -58,6 +58,7 @@ public class GameAudio : MonoBehaviour
     public void PlayDeath() { PlayUI(death); }
     public void Click() { PlayUI(click); }
     public void PlayUnlock() { PlayEffect(unlock); }
+    public void PlayLevelComplete() { PlayUI(levelComplete); }
     public void PlayFinish() { PlayUI(finish); }
     public void PlayLose() { PlayUI(lose); }
     public void PlayPatrolWarning() { PlayEffect(patrolWarning); }
@@ -69,7 +70,6 @@ public class GameAudio : MonoBehaviour
 
     public static void SetPaused(bool paused)
     {
-        AudioListener.pause = paused;
         Instance.pauseAudio.SetPaused(paused);
     }
 
@@ -77,6 +77,5 @@ public class GameAudio : MonoBehaviour
     {
         if (Instance != this) return;
         Instance = null;
-        AudioListener.pause = false;
     }
 }

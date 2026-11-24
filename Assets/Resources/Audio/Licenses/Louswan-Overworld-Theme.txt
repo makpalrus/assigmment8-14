@@ -1,0 +1,11 @@
+Overworld Theme
+Author: Louswan
+Source: https://opengameart.org/content/overworld-theme-0
+Source page license: CC0 1.0 Universal
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Local legal text: CC0-1.0.txt
+
+menu.wav is the original platformer.wav.
+level.wav is the alternate platformer_alt_0.wav.
+Audio bytes are unchanged; filenames were changed for the Skybound project.
+Source URLs, exact original filenames and SHA-256 hashes are in Documentation/Audio-sources.json.

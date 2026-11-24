@@ -1,0 +1,24 @@
+Licensed audio file checks
+21 licensed clips; existing clip GUIDs preserved; separate level completion and final victory.
+PASS jump.ogg | 0.47 seconds | 44100 Hz | 2 channels | source hash matches
+PASS land.ogg | 0.11 seconds | 44100 Hz | 2 channels | source hash matches
+PASS coin.ogg | 0.549 seconds | 44100 Hz | 1 channels | source hash matches
+PASS heal.ogg | 1.149 seconds | 44100 Hz | 1 channels | source hash matches
+PASS hurt.ogg | 1.019 seconds | 44100 Hz | 1 channels | source hash matches
+PASS hurt_2.ogg | 1.228 seconds | 44100 Hz | 1 channels | source hash matches
+PASS hurt_3.ogg | 1.451 seconds | 44100 Hz | 1 channels | source hash matches
+PASS death.ogg | 0.47 seconds | 44100 Hz | 2 channels | source hash matches
+PASS click.ogg | 0.1 seconds | 44100 Hz | 1 channels | source hash matches
+PASS unlock.ogg | 0.827 seconds | 44100 Hz | 1 channels | source hash matches
+PASS win.ogg | 1.387 seconds | 44100 Hz | 2 channels | source hash matches
+PASS lose.ogg | 0.103 seconds | 44100 Hz | 2 channels | source hash matches
+PASS patrolwarning.ogg | 0.661 seconds | 44100 Hz | 1 channels | source hash matches
+PASS shooterwarning.ogg | 0.724 seconds | 44100 Hz | 1 channels | source hash matches
+PASS chargerwarning.ogg | 1.019 seconds | 44100 Hz | 1 channels | source hash matches
+PASS strike.ogg | 0.549 seconds | 44100 Hz | 1 channels | source hash matches
+PASS shoot.ogg | 1.1 seconds | 44100 Hz | 1 channels | source hash matches
+PASS dash.ogg | 0.496 seconds | 44100 Hz | 2 channels | source hash matches
+PASS menu.wav | 33.1 seconds | 44100 Hz | 2 channels | source hash matches
+PASS level.wav | 41.378 seconds | 44100 Hz | 2 channels | source hash matches
+
+PASS levelComplete.ogg | 0.621 seconds | 44100 Hz | 2 channels | source hash matches
