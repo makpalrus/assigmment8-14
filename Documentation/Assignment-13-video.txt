@@ -1,0 +1,44 @@
+ASSIGNMENT 13 — СЦЕНАРИЙ ВИДЕО, 2:45
+
+Перед записью
+Открой Level_3. Для OFF выключи Effects On на Juice Effects и компонент Post FX (Volume). Запиши один удар. Для ON включи оба и повтори тот же момент. При монтаже поставь два фрагмента рядом с надписями OFF и ON. Одной галочки Volume недостаточно: она меняет только постобработку.
+Открой Assets/VFX/HitFlash.shadergraph и Documentation/Assignment-13-script-map.svg заранее. Голос в MP4 должен быть твоим, на английском.
+
+0:00–0:15 — Покажи третий уровень
+Hi! This is Skybound. For Assignment thirteen, I added visual effects. I will show the effects and how the scripts work.
+Привет! Это Skybound. Для задания 13 я добавила визуальные эффекты. Я покажу эффекты и работу скриптов.
+
+0:15–0:40 — Покажи рядом одинаковый удар OFF и ON
+Here is the same hit with effects off and on. With effects on, particles appear and the sprite flashes white. The camera shakes, and the game stops for a very short time.
+Вот одинаковое попадание с выключенными и включёнными эффектами. С эффектами появляются частицы, а спрайт вспыхивает белым. Камера трясётся, игра останавливается на очень короткое время.
+
+0:40–1:15 — Пять событий: приземление, монета, попадание, смерть, победа
+Here are five events: landing, a coin pickup, a hit, death, and victory. Each event has particles. The effects are short, so I can still see the enemies and the buttons.
+Вот пять событий: приземление, подбор монеты, попадание, смерть и победа. У каждого события есть частицы. Эффекты короткие, поэтому враги и кнопки остаются видны.
+Для смерти покажи смерть игрока или босса, для победы — финальный флажок после монет и босса. Это могут быть отдельные заранее записанные фрагменты.
+
+1:15–1:40 — Покажи Shader Graph и Volume в Inspector
+This Shader Graph makes the white hit flash. The boss fades away when it dies. Here is the Volume with Bloom, Color Adjustments, and Vignette. I can turn it off and on.
+Этот Shader Graph создаёт белую вспышку при попадании. Босс исчезает при смерти. Вот Volume с Bloom, Color Adjustments и Vignette. Я могу выключать и включать его.
+Открой Post FX (Volume), переключай галочку компонента Volume. Is Global не меняй.
+
+1:40–2:10 — Покажи карту скриптов
+Here is my script map. Player Health and Boss call Juice Effects. It creates particles and calls Hit Flash, Camera Shake, and Hit Stop. Game HUD shows the counters. Game Panels shows pause and results. Run Progress checks the full run and best time.
+Вот карта скриптов. PlayerHealth и Boss вызывают JuiceEffects. Он создаёт частицы и вызывает HitFlash, CameraShake и HitStop. GameHUD показывает счётчики. GamePanels показывает паузу и результат. RunProgress проверяет полное прохождение и лучшее время.
+
+2:10–2:35 — Покажи настоящие снимки FPS с телефона и Profiler
+Here is the FPS counter on my phone with all effects on. Here is the Profiler connected to my phone during a busy moment. 
+Вот счётчик FPS на моём телефоне со всеми включёнными эффектами. Вот Profiler, подключённый к телефону во время насыщенного момента.
+Этот текст используй только после реальной проверки телефона. Не называй снимок Unity Editor или Unity Remote доказательством FPS сборки на телефоне. Если проверки пока нет, честный вариант: The FPS counter is from the Unity Editor. I have not tested performance on a real phone yet. — Счётчик FPS из редактора Unity. Я ещё не проверила производительность на настоящем телефоне. Этот вариант не закрывает требование задания.
+
+2:35–2:45 — Покажи финальный экран
+The effects make hits and rewards clear. The controls are still easy to see. Thank you!
+Эффекты делают попадания и награды понятнее. Кнопки остаются хорошо видны. Спасибо!
+
+ЧТО ЗАГРУЗИТЬ В CANVAS
+1. MP4, 2–3 минуты, с твоим голосом на английском: OFF/ON рядом, пять событий, shader, карта скриптов. Именно файл, не ссылка.
+2. APK. Для пользователя iPhone задание разрешает вместо APK короткое видео, записанное с телефона.
+3. Снимок FPS с настоящего телефона, все эффекты включены; нужно подтвердить 30+ FPS.
+4. Снимок Profiler, подключённого к телефону во время насыщенного момента.
+5. В комментарий к сдаче — ссылка на репозиторий. В нём должны быть коммиты этой недели и DECISIONS.md.
+Карта скриптов показывается в основном видео. Отдельная загрузка карты заданием не требуется.

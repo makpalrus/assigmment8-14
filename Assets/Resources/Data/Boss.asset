@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 364efeba213d55d43821882e40346dee, type: 3}
+  m_Name: Boss
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyStats
+  maxHP: 5
+  visionRange: 10
+  visionAngle: 360
+  windUp: 0.9
+  cooldown: 2.2
+  damage: 1
+  patrolSpeed: 0
+  chaseSpeed: 0
+  strikeReach: 0
+  waypointOffsets: {x: -7, y: 1.7}
+  scanInterval: 1.2
+  projectileSpeed: 4.3
+  projectileLifetime: 2
+  projectileScale: 0.35
+  dashSpeed: 4.3
+  dashDistance: 7.5
+  laneTolerance: 0.65
+  hitReach: 1.2
+  loseTime: 2
+  preferredDistance: 5
+  moveSpeed: 2.2
+  recoveryTime: 0.4

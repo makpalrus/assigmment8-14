@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="800" viewBox="0 0 1500 800">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 10 5 0 10" fill="#69549c"/></marker></defs>
+<rect width="1500" height="800" fill="#faf6ed"/>
+<g font-family="Arial,sans-serif" fill="#302847">
+<text x="60" y="65" font-size="38" font-weight="bold">SKYBOUND · BOSS + JUICE PASS</text>
+<text x="60" y="105" font-size="23">Level 3 · gameplay stays the same when FX are OFF</text>
+<g fill="#fff" stroke="#b7a8cc" stroke-width="2">
+<rect x="55" y="160" width="340" height="145" rx="18"/>
+<rect x="490" y="160" width="420" height="200" rx="18"/>
+<rect x="1020" y="160" width="420" height="440" rx="18" fill="#ebe5fa"/>
+<rect x="55" y="410" width="340" height="190" rx="18"/>
+<rect x="490" y="445" width="420" height="155" rx="18"/>
+<rect x="55" y="655" width="1385" height="95" rx="18"/>
+</g>
+<g font-size="27" font-weight="bold">
+<text x="80" y="205">Input Actions → Player</text>
+<text x="515" y="205">Boss</text>
+<text x="1045" y="205">JuiceEffects</text>
+<text x="80" y="455">PlayerHealth + GameUI</text>
+<text x="515" y="490">GameHUD + GamePanels</text>
+<text x="80" y="695">LevelData → LevelLoader → Boss prefab</text>
+</g>
+<g font-size="23">
+<text x="80" y="250">ATTACK / X / mouse</text>
+<text x="80" y="282">Projectile → TakeHit</text>
+<text x="515" y="250">Idle → Aim → Cooldown</text>
+<text x="515" y="290">Attack during Cooldown · 5 HP</text>
+<text x="515" y="330">Hit / death → FX + dissolve</text>
+<text x="1045" y="255">Particle prefab bursts</text>
+<text x="1045" y="305">HitFlash · MaterialPropertyBlock</text>
+<text x="1045" y="355">CameraShake · HitStop</text>
+<text x="1045" y="405">FpsCounter · real-time FPS</text>
+<text x="1045" y="455">Volume: Bloom / color / vignette</text>
+<text x="1045" y="505">JuiceEffects: dissolve + squash</text>
+<text x="1045" y="555">Stop Action Destroy cleans bursts</text>
+<text x="80" y="500">Hurt · death</text>
+<text x="80" y="540">Coin · landing · victory</text>
+<text x="80" y="580">Direct Inspector references</text>
+<text x="515" y="535">Update HP bar and attack hint</text>
+<text x="515" y="575">Exit: all coins + boss defeated</text>
+<text x="80" y="732">EnemyStats + PlayerStats: balance · RunProgress: full run → best time</text>
+</g>
+<g fill="none" stroke="#69549c" stroke-width="3" marker-end="url(#a)">
+<path d="M395 235H490"/>
+<path d="M910 265H1020"/>
+<path d="M700 360V445"/>
+<path d="M395 500H440V385H990V420H1020"/>
+</g>
+</g></svg>
+
+

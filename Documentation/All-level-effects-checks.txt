@@ -1,0 +1,53 @@
+All-level particle and Inspector Volume checks
+PASS Level 1 has assigned particle controller and FPS label
+PASS Level 1 has active Volume and camera post-processing
+PASS Level 1 profile includes Bloom, Color Adjustments and Vignette
+PASS Level 1 has no FX toggle button
+PASS Level 1 player uses hit-flash shader
+PASS Level 1 Hit Sparks is a capped self-cleaning burst
+PASS Level 1 Pickup Sparkles is a capped self-cleaning burst
+PASS Level 1 Landing Dust is a capped self-cleaning burst
+PASS Level 1 Defeat Burst is a capped self-cleaning burst
+PASS Level 1 Win Burst is a capped self-cleaning burst
+PASS Level 1 Impact Dust is a capped self-cleaning burst
+PASS Level 2 has assigned particle controller and FPS label
+PASS Level 2 has active Volume and camera post-processing
+PASS Level 2 profile includes Bloom, Color Adjustments and Vignette
+PASS Level 2 has no FX toggle button
+PASS Level 2 player uses hit-flash shader
+PASS Level 2 Hit Sparks is a capped self-cleaning burst
+PASS Level 2 Pickup Sparkles is a capped self-cleaning burst
+PASS Level 2 Landing Dust is a capped self-cleaning burst
+PASS Level 2 Defeat Burst is a capped self-cleaning burst
+PASS Level 2 Win Burst is a capped self-cleaning burst
+PASS Level 2 Impact Dust is a capped self-cleaning burst
+PASS Level 3 has assigned particle controller and FPS label
+PASS Level 3 has active Volume and camera post-processing
+PASS Level 3 profile includes Bloom, Color Adjustments and Vignette
+PASS Level 3 has no FX toggle button
+PASS Level 3 player uses hit-flash shader
+PASS Level 3 Hit Sparks is a capped self-cleaning burst
+PASS Level 3 Pickup Sparkles is a capped self-cleaning burst
+PASS Level 3 Landing Dust is a capped self-cleaning burst
+PASS Level 3 Defeat Burst is a capped self-cleaning burst
+PASS Level 3 Win Burst is a capped self-cleaning burst
+PASS Level 3 Impact Dust is a capped self-cleaning burst
+PASS Level 1 loads with live scene references
+PASS Level 1 actual jump emits dust
+PASS Level 1 actual coin pickup emits sparks
+PASS Level 1 Volume checkbox disables only post-processing
+PASS Level 1 pause still stops the timer
+PASS Level 2 loads with live scene references
+PASS Scene two spawns its three enemies
+PASS Level 2 actual jump emits dust
+PASS Level 2 actual coin pickup emits sparks
+PASS Level 2 Volume checkbox disables only post-processing
+PASS Level 2 pause still stops the timer
+PASS Level 3 loads with live scene references
+PASS Level 3 actual jump emits dust
+PASS Level 3 actual coin pickup emits sparks
+PASS Level 3 Volume checkbox disables only post-processing
+PASS Level 3 pause still stops the timer
+PASS All three scenes complete a valid run
+PASS Menu return restores time and keeps one audio manager
+Original player save restored
